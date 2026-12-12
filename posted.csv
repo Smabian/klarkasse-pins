@@ -6,3 +6,8 @@ id,produkt,geplant_utc,batch
 B1-c1,B1,2026-12-17T18:31:00,2026-12-13.csv
 01-p1,01,2026-12-18T18:36:00,2026-12-13.csv
 02-t1,02,2026-12-19T18:33:00,2026-12-13.csv
+01-p2,01,sofort,2026-12-12-sofort.csv
+02-t2,02,sofort,2026-12-12-sofort.csv
+04-t1,04,sofort,2026-12-12-sofort.csv
+07-p1,07,sofort,2026-12-12-sofort.csv
+01-t1,01,sofort,2026-12-12-sofort.csv
