@@ -7,3 +7,4 @@ Wird automatisch aus dem privaten Repo `Smabian/klarkasse` (`ops/pinterest/`) be
 - `batches/` – CSV je Wochenstapel für den Pinterest-Massen-Upload
 - `posted.csv` – welche Pins wann geplant sind
 - `shop/` – Verkaufsseite für die Digistore24-Pakete (GitHub Pages: https://smabian.github.io/klarkasse-pins/shop/). Wird mit `kanaele/digistore24/landingpage/fill.py` aus dem privaten Repo erzeugt, nicht hier von Hand ändern.
+- `ratgeber/`, `sitemap.xml`, `robots.txt` – Ratgeber-Artikel für Google (https://shop.wenzel-digital.com/ratgeber/). Werden mit `ops/ratgeber/build.py` aus dem privaten Repo erzeugt, nicht hier von Hand ändern.
